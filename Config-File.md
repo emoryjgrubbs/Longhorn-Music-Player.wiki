@@ -38,7 +38,10 @@ The following line-blocks are equivalent:
 The following lines are equivalent:
 
     MaxHistory = 6
+    MaxHistory = 2 * 3
     MaxHistory = { 2 * 3 }
+
+*Int and Float type options automatically enter a math block 
 
 The following are valid operators:
 
