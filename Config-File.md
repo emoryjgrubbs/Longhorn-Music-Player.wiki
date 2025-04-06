@@ -1,4 +1,5 @@
 # Config File Syntax
+Config Files are read by a custom parser. The config language was designed to be as flexible as possible, requiring few special characters. To accommodate this, each statement must be alone on a single line.
 
 ### White Space - white space is ignored outside of paths, this includes at the end of paths
 The following lines are equivalent:
@@ -122,3 +123,20 @@ The following line read \\{5} as the path segment {5}:
 
     File = ~/some/path/with\{5}
         -> Path: ~/some/path/with{5}
+
+### Example Config
+
+    /* Longhorn Configuration File */
+    /* Library Paths */
+    LibraryPath = ~/Music
+    /*
+    LibraryPath = ~/unused/path/1
+    LibraryPath = ~/unused/path/2
+    LibraryPath = ~/unused/path/3
+    */
+    /* Settings */
+    MaxHistory = 100
+    TopSongsLen = 500
+    TopAlbumsLen = 100
+    TopArtistsLen = 20
+    TopDecayRate = 7 / 10
