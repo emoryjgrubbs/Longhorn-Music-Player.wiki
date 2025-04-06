@@ -129,7 +129,7 @@ The following line read \\{5} as the path segment {5}:
     /* Longhorn Configuration File */
     /* Library Paths */
     LibraryPath = ~/Music
-    /*
+    /* Unused Library Paths
     LibraryPath = ~/unused/path/1
     LibraryPath = ~/unused/path/2
     LibraryPath = ~/unused/path/3
